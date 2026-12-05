@@ -1,0 +1,28 @@
+{
+  "calendars": {
+    "IN": ["2025-01-26", "2025-08-15", "2025-10-02", "2026-01-26", "2026-08-15", "2026-10-02"]
+  },
+  "requests": [
+    {"id": "excel-doc-PRICE", "settle": "2008-02-15", "yield": "0.065",
+     "bond": {"issue": "2007-11-15", "maturity": "2017-11-15", "coupon_rate": "0.0575", "frequency": 2, "day_count": "30/360"}},
+    {"id": "par-on-coupon-date", "settle": "2025-01-15", "yield": "0.07",
+     "bond": {"issue": "2020-01-15", "maturity": "2030-01-15", "coupon_rate": "0.07", "frequency": 2, "day_count": "ACT/ACT ICMA"}},
+    {"id": "corp-INR-ACT365-quarterly", "settle": "2025-03-10", "clean_price": "101.35",
+     "bond": {"issue": "2023-06-30", "maturity": "2028-06-30", "coupon_rate": "0.0925", "frequency": 4, "day_count": "ACT/365F", "eom": true, "pay_convention": "MODIFIED_FOLLOWING", "calendar": "IN"}},
+    {"id": "zero-coupon-ACT360", "settle": "2025-02-01", "yield": "0.0715",
+     "bond": {"issue": "2024-08-01", "maturity": "2026-08-01", "coupon_rate": "0", "frequency": 2, "day_count": "ACT/360"}},
+    {"id": "short-first-stub-ICMA", "settle": "2024-05-01", "yield": "0.058",
+     "bond": {"issue": "2024-03-20", "maturity": "2029-09-15", "coupon_rate": "0.06", "frequency": 2, "day_count": "ACT/ACT ICMA"}},
+    {"id": "amortizing-monthly", "settle": "2025-01-20", "yield": "0.11",
+     "bond": {"issue": "2024-07-31", "maturity": "2027-07-31", "coupon_rate": "0.105", "frequency": 12, "day_count": "30E/360", "eom": true,
+              "amortization": [["2025-07-31", 25], ["2026-01-31", 25], ["2026-07-31", 25]]}},
+    {"id": "negative-yield-ISDA", "settle": "2024-02-29", "yield": "-0.004",
+     "bond": {"issue": "2022-02-28", "maturity": "2032-02-28", "coupon_rate": "0.01", "frequency": 1, "day_count": "ACT/ACT ISDA"}},
+    {"id": "INVALID-settle-after-maturity", "settle": "2031-01-01", "yield": "0.05",
+     "bond": {"issue": "2020-01-15", "maturity": "2030-01-15", "coupon_rate": "0.05"}}
+  ],
+  "demand_observations": {
+    "price": [98.2, 98.6, 99.0, 99.4, 99.8, 100.1, 100.5, 100.9, 101.3, 101.8],
+    "qty":   [910, 840, 770, 700, 610, 560, 480, 430, 360, 300]
+  }
+}
