@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [DHARA DESHMUKH]
-**Institution & Roll Identifier:** [VELLORE INSTITUTE OF TECHNOLOGY, BHOPAL | 23BAI10918]
-**GitHub Repository Link:** [https://github.com/dharadesh12345-hash/yubi-challenge-bond-pricing]
-**Target Commit Hash:** [9af2339f24181155029c15db5952a13fedbb3b08]
+Candidate Name: DHARA DESHMUKH
+Institution & Roll Identifier: VELLORE INSTITUTE OF TECHNOLOGY, BHOPAL | 23BAI10918
+GitHub Repository Link: https://github.com/dharadesh12345-hash/yubi-challenge-bond-pricing
+Target Commit Hash: 9af2339f24181155029c15db5952a13fedbb3b08
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically from term sheets: day-count fractions, coupon schedules (stubs, end-of-month, business-day rolls, amortization), price⇄yield conversion, risk, and price elasticity of demand — fast enough for batch repricing, and exact enough to be audited.
